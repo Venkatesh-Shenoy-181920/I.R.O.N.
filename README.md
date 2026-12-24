@@ -123,6 +123,6 @@ python app.py
 Special thanks to **[nihal-sam911](https://github.com/nihal-sam911)** for contributing the Graphite Notepad component to the project.
 
 ---
-
+## Status: Last Stage Testing & Debugging
 <div align="center">
 </div>
